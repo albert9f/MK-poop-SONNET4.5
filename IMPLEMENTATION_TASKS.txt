@@ -1,0 +1,354 @@
+PooPro - The World's Most Advanced Poop Tracking Application
+=============================================================
+Inspired by Apple's Design Excellence
+
+PROJECT OVERVIEW
+-----------------
+A premium web application for tracking and analyzing poop data for Matthew Klose and his dog Ozzie Klose.
+Think Apple.com but for sophisticated poop analytics with beautiful design, smooth animations, and exhaustive comparison tools.
+
+CORE FEATURES & IMPLEMENTATION TASKS
+=====================================
+
+1. PROJECT SETUP & FOUNDATION
+------------------------------
+✓ Initialize React + TypeScript + Vite project
+☐ Install and configure TailwindCSS with custom Apple-inspired design system
+☐ Set up project folder structure (components, pages, hooks, utils, types, stores)
+☐ Configure routing with React Router
+☐ Set up state management (Zustand or Redux Toolkit)
+☐ Configure TypeScript strict mode and path aliases
+☐ Set up ESLint and Prettier with custom rules
+
+2. DESIGN SYSTEM & COMPONENTS
+------------------------------
+☐ Create color palette (Apple-inspired whites, grays, blues, with poop browns/greens)
+☐ Configure custom fonts (SF Pro Display equivalent - Inter or similar)
+☐ Build reusable Button component (filled, outlined, ghost variants)
+☐ Build Card component with glassmorphism effects
+☐ Build Navigation bar (sticky, with blur effect)
+☐ Build Modal/Dialog component
+☐ Build Form Input components (text, number, date, select, textarea)
+☐ Build Toggle/Switch component
+☐ Build Dropdown/Select component
+☐ Build Slider component
+☐ Build Tab component
+☐ Build Toast/Notification system
+☐ Build Loading states and skeleton screens
+☐ Build Icon system (lucide-react or heroicons)
+
+3. DATA MODELS & TYPES
+----------------------
+☐ User interface (id, name, type: 'human'|'dog', avatar, preferences)
+☐ PoopEntry interface (id, userId, timestamp, bristolScale, weight, color, size, smell, consistency, duration, location, notes, images, tags)
+☐ Bristol Stool Scale enum (Type 1-7 with descriptions)
+☐ Color palette enum (brown variations, green, yellow, black, red, etc.)
+☐ Smell intensity scale (1-10)
+☐ Size measurements (length, diameter, volume estimate)
+☐ Location types (home, work, public, outdoor, etc.)
+☐ Analytics interfaces (daily stats, weekly trends, comparisons)
+☐ TechSpecs interface (specifications for poop characteristics)
+
+4. APPLE-STYLE HOMEPAGE
+-----------------------
+☐ Hero section with dramatic headline ("PooPro. Track your legacy.")
+☐ Large hero image/animation
+☐ Smooth scroll animations
+☐ Product cards for "PooPro" (Matthew) and "PooPro Mini" (Ozzie)
+☐ Feature highlights section (parallax scrolling)
+☐ "Why PooPro?" section with benefits
+☐ Video/animation showcase
+☐ Statistics counter (total poops tracked, accuracy percentage, etc.)
+☐ Call-to-action buttons
+☐ Footer with links
+
+5. PRODUCT LINEUP PAGE
+----------------------
+☐ Side-by-side comparison: PooPro vs PooPro Mini
+☐ Matthew's profile card with stats
+☐ Ozzie's profile card with stats
+☐ "Choose your model" selection interface
+☐ Detailed feature comparison grid
+☐ "What's included" section
+☐ Photo gallery for each "product"
+☐ Pricing display (free/premium tiers if applicable)
+
+6. TECH SPECS PAGE
+------------------
+☐ Detailed specifications layout (Apple-style)
+☐ Bristol Scale technical breakdown
+☐ Dimensions and measurements guide
+☐ Color accuracy information
+☐ Smell detection capabilities
+☐ Consistency analysis specs
+☐ Duration tracking precision
+☐ Storage capacity (cloud/local)
+☐ Supported locations and environments
+☐ Comparison engine specifications
+☐ Analytics algorithm details
+☐ Privacy and security features
+☐ Browser compatibility
+☐ Mobile responsiveness specs
+
+7. POOP LOGGING INTERFACE
+--------------------------
+☐ Quick log button (floating action button)
+☐ Comprehensive logging form with all attributes
+☐ User selector (Matthew vs Ozzie)
+☐ Date/time picker
+☐ Bristol Scale selector (visual with descriptions)
+☐ Weight input (with unit conversion)
+☐ Color picker (custom palette)
+☐ Size inputs (length, diameter)
+☐ Smell intensity slider
+☐ Consistency description
+☐ Duration timer
+☐ Location selector/GPS integration
+☐ Photo upload capability
+☐ Notes/observations text area
+☐ Tags/categories
+☐ Quick presets for common entries
+☐ Form validation
+☐ Success animations
+
+8. ANALYTICS DASHBOARD
+-----------------------
+☐ Overview stats cards (today, week, month, all-time)
+☐ Frequency chart (bar/line graph)
+☐ Bristol Scale distribution (pie chart)
+☐ Color analysis chart
+☐ Size trends over time
+☐ Smell intensity heatmap
+☐ Time of day analysis
+☐ Location breakdown
+☐ Consistency patterns
+☐ Health indicators and warnings
+☐ Personal records and achievements
+☐ Streak tracking
+☐ Comparative statistics (Matthew vs Ozzie)
+☐ Export data functionality (CSV, JSON, PDF reports)
+☐ Date range selector
+☐ Filter by user, location, type, etc.
+
+9. COMPARISON TOOLS (EXHAUSTIVE)
+---------------------------------
+☐ Matthew vs Ozzie comparison
+☐ Today vs Yesterday comparison
+☐ This Week vs Last Week comparison
+☐ This Month vs Last Month comparison
+☐ This Year vs Last Year comparison
+☐ Custom date range comparison
+☐ Morning vs Evening comparison
+☐ Weekday vs Weekend comparison
+☐ Home vs Away comparison
+☐ Before/After diet change comparison
+☐ Seasonal comparison (Spring/Summer/Fall/Winter)
+☐ Bristol Scale comparison over time
+☐ Size comparison (biggest, smallest, average)
+☐ Color palette evolution
+☐ Smell intensity comparison
+☐ Duration comparison
+☐ Frequency comparison (poops per day)
+☐ Consistency trends comparison
+☐ Location-based comparison
+☐ Side-by-side visual comparison view
+☐ Overlay comparison charts
+☐ Statistical significance indicators
+☐ Percentage change calculations
+☐ "Best" and "Worst" comparisons
+☐ Personal records comparison
+
+10. HISTORY/TIMELINE VIEW
+--------------------------
+☐ Calendar view with poop indicators
+☐ List view with infinite scroll
+☐ Search functionality
+☐ Advanced filters (date, user, bristol, color, location, etc.)
+☐ Sort options (newest, oldest, biggest, smelliest, etc.)
+☐ Entry detail view/modal
+☐ Edit existing entries
+☐ Delete entries (with confirmation)
+☐ Duplicate entry functionality
+☐ Bulk actions (delete multiple, export selected)
+☐ Timeline visualization
+☐ Heatmap view (GitHub-style contribution graph)
+☐ Gallery view for photos
+☐ Statistics sidebar
+
+11. ACCESSORIES & EXTRAS STORE PAGE
+------------------------------------
+☐ "Enhance Your PooPro Experience" hero section
+☐ Accessories grid layout
+☐ Smart Toilet Scale (fictional product)
+☐ PooPro Premium Subscription
+☐ Bristol Scale Poster
+☐ PooPro Field Guide Book
+☐ Emergency Kit
+☐ Travel Essentials
+☐ Smart Home Integration Bundle
+☐ PooPro Merch (t-shirts, mugs, stickers)
+☐ Gift Cards
+☐ Product detail pages
+☐ "Add to Cart" functionality (mock)
+☐ Product recommendations
+☐ Customer reviews (humorous, fictional)
+☐ 3D product previews
+
+12. ANIMATIONS & INTERACTIONS
+------------------------------
+☐ Page transition animations
+☐ Scroll-triggered animations
+☐ Parallax effects
+☐ Hover effects on interactive elements
+☐ Loading animations
+☐ Success/error animations
+☐ Chart animations
+☐ Modal open/close animations
+☐ Drawer slide animations
+☐ Skeleton loading screens
+☐ Micro-interactions (button clicks, toggles, etc.)
+☐ Smooth scrolling
+☐ Gesture support for mobile
+☐ Easter eggs and delight moments
+
+13. DATA PERSISTENCE
+--------------------
+☐ Local Storage implementation
+☐ IndexedDB for larger datasets
+☐ Data export functionality
+☐ Data import functionality
+☐ Automatic backup system
+☐ Data recovery options
+☐ Migration system for data structure updates
+☐ Sync across devices (optional backend)
+
+14. THEMES & CUSTOMIZATION
+---------------------------
+☐ Light theme (Apple-inspired white/gray)
+☐ Dark theme (true black/dark gray)
+☐ Automatic theme switching (system preference)
+☐ Manual theme toggle
+☐ Custom accent colors
+☐ Font size options
+☐ Accessibility settings
+☐ Reduced motion mode
+☐ High contrast mode
+
+15. USER EXPERIENCE ENHANCEMENTS
+---------------------------------
+☐ Onboarding flow for new users
+☐ Interactive tutorial
+☐ Tips and hints system
+☐ Keyboard shortcuts
+☐ Search functionality (global)
+☐ Quick actions menu
+☐ Favorites/bookmarks
+☐ Recent entries widget
+☐ Notifications/reminders
+☐ Goal setting (daily poop goals?)
+☐ Achievement system
+☐ Fun facts and trivia about digestion
+☐ Health tips based on data
+
+16. RESPONSIVE DESIGN
+---------------------
+☐ Mobile-first approach
+☐ Tablet optimization
+☐ Desktop large screen layouts
+☐ Touch-friendly interactions
+☐ Responsive navigation
+☐ Responsive charts and graphs
+☐ Responsive forms
+☐ Responsive grid layouts
+
+17. PERFORMANCE OPTIMIZATION
+-----------------------------
+☐ Code splitting
+☐ Lazy loading routes
+☐ Image optimization
+☐ Memoization of expensive calculations
+☐ Virtual scrolling for long lists
+☐ Debouncing user inputs
+☐ Service worker for offline capability
+☐ Cache strategies
+
+18. TESTING & QUALITY
+----------------------
+☐ Unit tests for utilities
+☐ Component tests
+☐ Integration tests
+☐ E2E tests
+☐ Accessibility testing
+☐ Performance testing
+☐ Cross-browser testing
+☐ Mobile device testing
+
+19. DOCUMENTATION
+-----------------
+☐ README with project overview
+☐ Setup instructions
+☐ Component documentation
+☐ API documentation (if backend added)
+☐ User guide
+☐ Design system documentation
+☐ Contributing guidelines
+
+20. DEPLOYMENT
+--------------
+☐ Build optimization
+☐ Environment configuration
+☐ Deploy to Vercel/Netlify
+☐ Custom domain setup
+☐ SSL certificate
+☐ Analytics integration (privacy-focused)
+☐ Error tracking (Sentry or similar)
+☐ Performance monitoring
+
+21. SAMPLE DATA & DEMO
+----------------------
+☐ Generate realistic sample data for Matthew
+☐ Generate realistic sample data for Ozzie
+☐ Create diverse examples across all Bristol types
+☐ Populate different time ranges
+☐ Create interesting patterns for demo
+☐ Add sample photos/images
+☐ Demo mode toggle
+
+EXTRA FEATURES (STRETCH GOALS)
+===============================
+☐ AI-powered health insights
+☐ Voice logging ("Hey PooPro, log a poop")
+☐ Apple Watch integration concept
+☐ Social sharing (anonymized stats)
+☐ Leaderboards (fun comparisons with friends)
+☐ Weather correlation analysis
+☐ Diet tracking integration
+☐ Medication tracking
+☐ Mood correlation
+☐ Exercise correlation
+☐ Sleep quality correlation
+☐ Advanced ML predictions
+☐ Poop personality quiz
+☐ Annual "Year in Poop" report (Spotify Wrapped style)
+☐ 3D visualizations
+☐ AR features (view your poop stats in AR)
+☐ Gamification elements
+☐ Community features
+☐ Multi-language support
+☐ Veterinarian mode for Ozzie's health
+☐ PDF report generation for doctor visits
+
+TECHNICAL STACK
+===============
+Frontend: React 18 + TypeScript
+Build Tool: Vite
+Styling: TailwindCSS + CSS Modules
+Animation: Framer Motion
+Charts: Recharts or Chart.js
+State: Zustand or Redux Toolkit
+Router: React Router v6
+Forms: React Hook Form + Zod
+Icons: Lucide React
+Date: date-fns
+Storage: LocalStorage + IndexedDB (Dexie.js)
+Testing: Vitest + React Testing Library
